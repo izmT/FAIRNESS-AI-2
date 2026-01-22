@@ -1,0 +1,44 @@
+# Environnements Python
+projet-env/
+fairness/
+.venv/
+venv/
+env/
+
+# Logs / sorties / modèles
+expe_log/
+runs/
+logs/
+outputs/
+results/
+checkpoints/
+models/
+wandb/
+mlruns/
+
+# Données / datasets
+izma/train/
+izma/valid/
+data/
+datasets/
+
+# Caches
+__pycache__/
+.ipynb_checkpoints/
+*.log
+
+# Gros formats ML/data
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.pkl
+*.joblib
+*.npy
+*.npz
+*.csv
+*.parquet
+*.zip
+*.tar
+*.gz
+*.7z
